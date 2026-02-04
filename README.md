@@ -1,5 +1,5 @@
 # 💫 About Me:
-Sou Guilherme Cavalcante dos Santos, desenvolvedor fullstack júnior 💻, formado em Desenvolvimento de Sistemas pela Etec Jardim Ângela 🎓. Possuo experiência em desenvolvimento web, programação 🖥️ e criação de projetos diversificados, incluindo sites interativos, ferramentas e aplicações ⚡.<br><br>Tenho paixão por resolver problemas complexos, aprender novas tecnologias e contribuir com projetos que gerem impacto real. Estou aberto a colaborações e desafios profissionais que me permitam evoluir e agregar valor 💡.
+Sou Guilherme Cavalcante dos Santos, desenvolvedor fullstack júnior 💻, formado em Desenvolvimento de Sistemas pela Etec 🎓. Possuo experiência em desenvolvimento web, programação 🖥️ e criação de projetos diversificados, incluindo sites interativos, ferramentas e aplicações ⚡.<br><br>Tenho paixão por resolver problemas complexos, aprender novas tecnologias e contribuir com projetos que gerem impacto real. Estou aberto a colaborações e desafios profissionais que me permitam evoluir e agregar valor 💡.
 
 
 ## 🌐 Socials:
