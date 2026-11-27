@@ -1,4 +1,4 @@
-<!-- Golden Legacy | guilherme-c-dev -->
+<!-- Golden Legacy | guilherme-c-tech -->
 <div align="center">
   <img src="./assets/banner.png" width="100%" alt="Johnny Joestar looking back across a golden desert">
   <br>
@@ -9,10 +9,10 @@
 
   <br><br>
 
-![Profile views](https://komarev.com/ghpvc/?username=guilherme-c-dev&style=for-the-badge&color=94713C&label=PROFILE+VIEWS)
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fguilherme-c-dev&query=%24.public_repos&label=Public+repositories&color=94713C&labelColor=211B13&style=for-the-badge&logo=github&logoColor=D4AF68)](https://github.com/guilherme-c-dev?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=guilherme-c-tech&style=for-the-badge&color=94713C&label=PROFILE+VIEWS)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fguilherme-c-tech&query=%24.public_repos&label=Public+repositories&color=94713C&labelColor=211B13&style=for-the-badge&logo=github&logoColor=D4AF68)](https://github.com/guilherme-c-tech?tab=repositories)
 
-[![Public commits in the last 365 days](./assets/commit-activity.svg)](https://github.com/search?q=author%3Aguilherme-c-dev+is%3Apublic&type=commits)
+[![Public commits in the last 365 days](./assets/commit-activity.svg)](https://github.com/search?q=author%3Aguilherme-c-tech+is%3Apublic&type=commits)
 
 </div>
 
