@@ -27,7 +27,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
-      - name: Refresh badge from public GitHub search
+      - name: Refresh annual commit activity
+        env:
+          COMMIT_ACTIVITY_TOKEN: ${{ secrets.COMMIT_ACTIVITY_TOKEN }}
         run: python3 scripts/update-commit-activity.py
       - name: Commit badge only if changed
         run: |
