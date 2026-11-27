@@ -9,7 +9,7 @@
 
   <br><br>
 
-  <img src="https://komarev.com/ghpvc/?username=guilherme-c-tech&amp;style=for-the-badge&amp;color=94713C&amp;label=PROFILE+VIEWS" alt="Profile views" height="28">
+  <img src="https://gitviews.com/user/guilherme-c-tech.svg?style=for-the-badge&amp;label=PROFILE%20VIEWS&amp;label-color=%23211B13&amp;color=%2394713C" alt="Profile views" height="28">
   <a href="https://github.com/guilherme-c-tech?tab=repositories"><img src="./assets/public-repositories.svg" alt="Public repositories" height="28"></a>
   <a href="https://github.com/guilherme-c-tech"><img src="./assets/commit-activity.svg" alt="Commit activity in the last 365 days" height="28"></a>
 
