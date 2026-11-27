@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
 <a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
 
-  <br><br>
+  <br>
 
   <img src="https://gitviews.com/user/guilherme-c-tech.svg?style=for-the-badge&amp;label=PROFILE%20VIEWS&amp;label-color=%23211B13&amp;color=%2394713C" alt="Profile views" height="28">
   <a href="https://github.com/guilherme-c-tech?tab=repositories"><img src="./assets/public-repositories.svg" alt="Public repositories" height="28"></a>
