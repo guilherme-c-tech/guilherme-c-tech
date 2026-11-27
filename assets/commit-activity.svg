@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="213" height="28" viewBox="0 0 213 28" role="img" aria-label="Public commits: — / YEAR">
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="28" viewBox="0 0 218 28" role="img" aria-label="Public commits: 16 / YEAR">
   <title>Public commits authored by guilherme-c-dev in the last 365 calendar days (UTC); indexed default branches</title>
-  <path fill="#211B13" d="M0 0h135v28H0z"/><path fill="#94713C" d="M135 0h78v28H135z"/>
+  <path fill="#211B13" d="M0 0h135v28H0z"/><path fill="#94713C" d="M135 0h83v28H135z"/>
   <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="10" font-weight="bold" text-anchor="middle" letter-spacing=".65">
-    <text x="67.5" y="18" fill="#F5E8CD">PUBLIC COMMITS</text><text x="174.0" y="18" fill="#FFFFFF">— / YEAR</text>
+    <text x="67.5" y="18" fill="#F5E8CD">PUBLIC COMMITS</text><text x="176.5" y="18" fill="#FFFFFF">16 / YEAR</text>
   </g>
 </svg>
