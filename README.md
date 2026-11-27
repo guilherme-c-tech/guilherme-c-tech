@@ -83,18 +83,6 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
 
 ---
 
-**Field Notes**  
-*Notes from an ongoing journey.*
-
-**01 / Data experiments**  
-Working with SQL, relational databases, analytical queries and Power BI dashboards.
-
-**02 / Systems under observation**  
-Exploring Linux, Docker, Datadog, infrastructure metrics and logs.
-
-**03 / Beyond the application**  
-Studying cloud fundamentals and how software, data and infrastructure connect.
-
 <div align="center">
   <img src="./assets/golden-ratio.svg" width="100%" alt="Antique gold Fibonacci spiral divider">
   <p><em>The journey is far from over.</em></p>
