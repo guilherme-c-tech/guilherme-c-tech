@@ -4,10 +4,10 @@
   <br>
   <img src="./assets/golden-journey.svg" width="700" alt="Data, Engineering &amp; Observability — Golden Journey">
   <br>
-  <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
-<a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
-
-  <br>
+  <p>
+    <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
+    <a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
+  </p>
 
   <img src="https://gitviews.com/user/guilherme-c-tech.svg?style=for-the-badge&amp;label=PROFILE%20VIEWS&amp;label-color=%23211B13&amp;color=%2394713C" alt="Profile views" height="28">
   <a href="https://github.com/guilherme-c-tech?tab=repositories"><img src="./assets/public-repositories.svg" alt="Public repositories" height="28"></a>
@@ -87,7 +87,9 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
   <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
 <a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
   <a href="https://github.com/guilherme-c-tech?tab=repositories"><img src="./assets/repositories.svg" alt="Repositories" height="28"></a>
-    <p><sub>☕ Powered by coffee, curiosity, and a few too many SQL queries.</sub></p>
+  <p>
+    <img src="./assets/coffee-note.svg" width="460" alt="Powered by coffee, curiosity, and a few too many SQL queries.">
+  </p>
 </div>
 
 <!-- Artwork: fan-art adaptations inspired by Steel Ball Run (JoJo's Bizarre Adventure), by Hirohiko Araki. -->
