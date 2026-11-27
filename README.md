@@ -9,10 +9,9 @@
 
   <br><br>
 
-![Profile views](https://komarev.com/ghpvc/?username=guilherme-c-tech&style=for-the-badge&color=94713C&label=PROFILE+VIEWS)
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fguilherme-c-tech&query=%24.public_repos&label=Public+repositories&color=94713C&labelColor=211B13&style=for-the-badge&logo=github&logoColor=D4AF68)](https://github.com/guilherme-c-tech?tab=repositories)
-
-[![Public commits in the last 365 days](./assets/commit-activity.svg)](https://github.com/search?q=author%3Aguilherme-c-tech+is%3Apublic&type=commits)
+  <img src="https://komarev.com/ghpvc/?username=guilherme-c-tech&amp;style=for-the-badge&amp;color=94713C&amp;label=PROFILE+VIEWS" alt="Profile views" height="28">
+  <a href="https://github.com/guilherme-c-tech?tab=repositories"><img src="./assets/public-repositories.svg" alt="Public repositories" height="28"></a>
+  <a href="https://github.com/guilherme-c-tech"><img src="./assets/commit-activity.svg" alt="Commit activity in the last 365 days" height="28"></a>
 
 </div>
 
@@ -81,14 +80,13 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
 
 </div>
 
----
 
 <div align="center">
   <img src="./assets/golden-ratio.svg" width="100%" alt="Antique gold Fibonacci spiral divider">
   <p><em>The journey is far from over.</em></p>
   <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
 <a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
-  <a href="https://github.com/guilherme-c-dev?tab=repositories"><img src="./assets/repositories.svg" alt="Repositories" height="28"></a>
+  <a href="https://github.com/guilherme-c-tech?tab=repositories"><img src="./assets/repositories.svg" alt="Repositories" height="28"></a>
 </div>
 
 <!-- Artwork: fan-art adaptations inspired by Steel Ball Run (JoJo's Bizarre Adventure), by Hirohiko Araki. -->

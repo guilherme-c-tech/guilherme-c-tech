@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="74" viewBox="0 0 760 74" role="img" aria-label="Golden Ratio divider">
-  <defs><linearGradient id="left"><stop stop-color="#94713C" stop-opacity="0"/><stop offset="1" stop-color="#94713C" stop-opacity=".85"/></linearGradient><linearGradient id="right"><stop stop-color="#94713C" stop-opacity=".85"/><stop offset="1" stop-color="#94713C" stop-opacity="0"/></linearGradient></defs>
-  <path d="M16 37H327" stroke="url(#left)"/><path d="M433 37H744" stroke="url(#right)"/>
-  <g transform="translate(344.4 15) scale(.8)" fill="none" stroke="#94713C" stroke-width=".85">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="52" viewBox="0 0 760 52" role="img" aria-label="Golden ratio divider">
+  <path d="M12 26H343 M417 26H748" fill="none" stroke="#94713C" stroke-width="1.4" stroke-linecap="round"/>
+  <g transform="translate(352.41 8.95) scale(.62)" fill="none" stroke="#94713C" stroke-width="1.15">
     <rect width="89" height="55"/><path d="M55 0V55 M55 34H89 M68 34V55 M55 42H68 M63 34V42 M63 39H68"/>
-    <path d="M0 55 A55 55 0 0 1 55 0 A34 34 0 0 1 89 34 A21 21 0 0 1 68 55 A13 13 0 0 1 55 42 A8 8 0 0 1 63 34 A5 5 0 0 1 68 39" stroke="#D4AF68" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M0 55 A55 55 0 0 1 55 0 A34 34 0 0 1 89 34 A21 21 0 0 1 68 55 A13 13 0 0 1 55 42 A8 8 0 0 1 63 34 A5 5 0 0 1 68 39" stroke="#D4AF68" stroke-width="2.1" stroke-linecap="round"/>
   </g>
 </svg>
