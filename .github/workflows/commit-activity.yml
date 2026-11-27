@@ -1,0 +1,42 @@
+name: Refresh annual public commits
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 12 * * 1'
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - '.github/workflows/commit-activity.yml'
+      - 'scripts/update-commit-activity.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: annual-public-commits
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Refresh badge from public GitHub search
+        run: python3 scripts/update-commit-activity.py
+      - name: Commit badge only if changed
+        run: |
+          git add assets/commit-activity.svg
+          if git diff --cached --quiet; then
+            echo "No badge changes."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh annual public commit badge'
+          git push
