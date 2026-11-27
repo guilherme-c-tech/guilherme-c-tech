@@ -7,7 +7,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from xml.sax.saxutils import escape
 
-USERNAME = "guilherme-c-dev"
+USERNAME = os.environ["GITHUB_REPOSITORY_OWNER"]
 OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "commit-activity.svg"
 
 
@@ -36,7 +36,7 @@ def render(count=None):
     right = max(78, len(value) * 7 + 20)
     width = left + right
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="28" viewBox="0 0 {width} 28" role="img" aria-label="Commit activity: {value}">
-  <title>Commits authored by guilherme-c-dev in the last 365 calendar days (UTC); indexed default branches visible to the token</title>
+  <title>Commits authored by guilherme-c-tech in the last 365 calendar days (UTC); indexed default branches visible to the token</title>
   <path fill="#211B13" d="M0 0h{left}v28H0z"/><path fill="#94713C" d="M{left} 0h{right}v28H135z"/>
   <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="10" font-weight="bold" text-anchor="middle" letter-spacing=".65">
     <text x="{left/2}" y="18" fill="#F5E8CD">COMMIT ACTIVITY</text><text x="{left+right/2}" y="18" fill="#FFFFFF">{value}</text>
