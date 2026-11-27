@@ -87,6 +87,7 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
   <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
 <a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
   <a href="https://github.com/guilherme-c-tech?tab=repositories"><img src="./assets/repositories.svg" alt="Repositories" height="28"></a>
+    <p><sub>☕ Powered by coffee, curiosity, and a few too many SQL queries.</sub></p>
 </div>
 
 <!-- Artwork: fan-art adaptations inspired by Steel Ball Run (JoJo's Bizarre Adventure), by Hirohiko Araki. -->
