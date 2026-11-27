@@ -12,6 +12,8 @@
 ![Profile views](https://komarev.com/ghpvc/?username=guilherme-c-dev&style=for-the-badge&color=94713C&label=PROFILE+VIEWS)
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fguilherme-c-dev&query=%24.public_repos&label=Public+repositories&color=94713C&labelColor=211B13&style=for-the-badge&logo=github&logoColor=D4AF68)](https://github.com/guilherme-c-dev?tab=repositories)
 
+[![Public commits in the last 365 days](./assets/commit-activity.svg)](https://github.com/search?q=author%3Aguilherme-c-dev+is%3Apublic&type=commits)
+
 </div>
 
 ---
@@ -81,7 +83,20 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
 
 ---
 
+**Field Notes**  
+*Notes from an ongoing journey.*
+
+**01 / Data experiments**  
+Working with SQL, relational databases, analytical queries and Power BI dashboards.
+
+**02 / Systems under observation**  
+Exploring Linux, Docker, Datadog, infrastructure metrics and logs.
+
+**03 / Beyond the application**  
+Studying cloud fundamentals and how software, data and infrastructure connect.
+
 <div align="center">
+  <img src="./assets/golden-ratio.svg" width="100%" alt="Antique gold Fibonacci spiral divider">
   <p><em>The journey is far from over.</em></p>
   <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
 <a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
