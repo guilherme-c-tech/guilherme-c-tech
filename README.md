@@ -2,14 +2,12 @@
 <div align="center">
   <img src="./assets/banner.png" width="100%" alt="Johnny Joestar looking back across a golden desert">
   <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=IM+Fell+English&amp;size=22&amp;duration=4000&amp;pause=1200&amp;color=D4AF68&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=48&amp;lines=Data%2C+Engineering+%26+Observability%3BComputer+Science+Student+%40+FIAP%3BUnderstanding+Data.+Exploring+Systems.%3BPrecision%2C+Curiosity+and+Continuous+Learning%3BThe+journey+is+far+from+over.">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=IM+Fell+English&amp;size=22&amp;duration=4000&amp;pause=1200&amp;color=795822&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=48&amp;lines=Data%2C+Engineering+%26+Observability%3BComputer+Science+Student+%40+FIAP%3BUnderstanding+Data.+Exploring+Systems.%3BPrecision%2C+Curiosity+and+Continuous+Learning%3BThe+journey+is+far+from+over.">
-    <img src="https://readme-typing-svg.demolab.com/?font=IM+Fell+English&amp;size=22&amp;duration=4000&amp;pause=1200&amp;color=D4AF68&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=48&amp;lines=Data%2C+Engineering+%26+Observability%3BComputer+Science+Student+%40+FIAP%3BUnderstanding+Data.+Exploring+Systems.%3BPrecision%2C+Curiosity+and+Continuous+Learning%3BThe+journey+is+far+from+over." width="700" alt="Data, Engineering and Observability — Computer Science Student at FIAP">
-  </picture>
+  <img src="./assets/golden-journey.svg" width="700" alt="Data, Engineering &amp; Observability — Golden Journey">
+  <br>
+  <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
+<a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-100E0B?style=for-the-badge&logoColor=D4AF68)](https://www.linkedin.com/in/guilherme-c-tech)
-[![Email](https://img.shields.io/badge/Email-100E0B?style=for-the-badge&logoColor=D4AF68&logo=gmail)](mailto:guilherme.cavalcante.tech@gmail.com)
+  <br><br>
 
 ![Profile views](https://komarev.com/ghpvc/?username=guilherme-c-dev&style=for-the-badge&color=94713C&label=PROFILE+VIEWS)
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fguilherme-c-dev&query=%24.public_repos&label=Public+repositories&color=94713C&labelColor=211B13&style=for-the-badge&logo=github&logoColor=D4AF68)](https://github.com/guilherme-c-dev?tab=repositories)
@@ -20,21 +18,19 @@
 
 <img src="./assets/coffee-break.png" align="right" width="220" alt="Johnny and Gyro taking a coffee break, in antique gold manga tones">
 
-I'm a Computer Science student at FIAP with a growing interest in **data, engineering, and computer systems**.
+I'm a Computer Science student at FIAP, drawn to the questions that arise when **data and software meet**.
 
-My current studies are centered on **data analytics and business intelligence**, working with SQL, Python, relational databases, and data visualization. I'm particularly interested in transforming raw data into meaningful information that supports decision-making.
+A SQL query, a dashboard, and a log file can tell very different stories about the same system. What interests me is figuring out how those stories fit together, what they reveal, and what might still be missing.
 
-I'm also exploring **data engineering**, including data modeling, processing, storage, and the infrastructure behind data-driven applications.
+My main focus is **data analytics and business intelligence**. I'm studying SQL, Python, databases, and visualization, with an interest in asking better questions and making sense of the results rather than just building charts.
 
-My interests extend to **cloud computing and observability**, where I'm learning about Linux, containers, networking, metrics, logs, and system performance.
+I'm also exploring **data engineering**, particularly how data is collected, modeled, transformed, and made available for analysis. My interest in **software engineering** connects naturally to this: APIs, application design, and the way different systems exchange information.
 
-With a background in software development, I remain interested in **software engineering, API design, and system architecture**.
+On the infrastructure side, I'm learning about **cloud computing and observability**, using Linux, containers, metrics, and logs to understand what happens when software is actually running.
 
-I value practical learning and enjoy connecting concepts from different areas of computer science through experiments and technical projects.
+**For me, the interesting part starts when the numbers don't add up.** That's when there's something worth investigating.
 
 <br clear="right">
-
-### Areas of interest
 
 - **Data Analytics:** SQL, Python, business intelligence, and data visualization.
 - **Data Engineering:** Data modeling, databases, data processing, and pipelines.
@@ -43,8 +39,6 @@ I value practical learning and enjoy connecting concepts from different areas of
 - **Observability:** Metrics, logs, dashboards, and infrastructure monitoring.
 
 ---
-
-## Technical toolkit
 
 <div align="center">
 
@@ -87,14 +81,11 @@ I value practical learning and enjoy connecting concepts from different areas of
 
 ---
 
-## Contribution activity
-
 <div align="center">
-  <a href="https://github.com/guilherme-c-dev?tab=overview">
-    <img src="https://ghchart.rshah.org/D4AF68/guilherme-c-dev" width="100%" alt="GitHub contribution calendar for guilherme-c-dev">
-  </a>
-  <br>
-  <sub>The journey is far from over.</sub>
+  <p><em>The journey is far from over.</em></p>
+  <a href="https://www.linkedin.com/in/guilherme-c-tech"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28"></a>
+<a href="mailto:guilherme.cavalcante.tech@gmail.com"><img src="./assets/email.svg" alt="Email" height="28"></a>
+  <a href="https://github.com/guilherme-c-dev?tab=repositories"><img src="./assets/repositories.svg" alt="Repositories" height="28"></a>
 </div>
 
 <!-- Artwork: fan-art adaptations inspired by Steel Ball Run (JoJo's Bizarre Adventure), by Hirohiko Araki. -->
