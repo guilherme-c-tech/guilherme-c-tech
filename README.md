@@ -25,7 +25,7 @@ A SQL query, a dashboard, and a log file can tell very different stories about t
 
 My main focus is **data analytics and business intelligence**. I'm studying SQL, Python, databases, and visualization, with an interest in asking better questions and making sense of the results rather than just building charts.
 
-I'm also exploring **data engineering**, particularly how data is collected, modeled, transformed, and made available for analysis. My interest in **software engineering** connects naturally to this: APIs, application design, and the way different systems exchange information.
+I'm also exploring **data engineering**, particularly how data is collected, modeled, transformed, and made available for analysis.
 
 On the infrastructure side, I'm learning about **cloud computing and observability**, using Linux, containers, metrics, and logs to understand what happens when software is actually running.
 
@@ -35,7 +35,6 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
 
 - **Data Analytics:** SQL, Python, business intelligence, and data visualization.
 - **Data Engineering:** Data modeling, databases, data processing, and pipelines.
-- **Software Engineering:** APIs, application development, and system architecture.
 - **Cloud & Infrastructure:** Cloud computing, Linux, containers, and networking.
 - **Observability:** Metrics, logs, dashboards, and infrastructure monitoring.
 
@@ -69,7 +68,7 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
 ![Datadog](https://img.shields.io/badge/Datadog-100E0B?style=for-the-badge&logoColor=D4AF68&logo=datadog)
 ![Grafana](https://img.shields.io/badge/Grafana-100E0B?style=for-the-badge&logoColor=D4AF68&logo=grafana)
 
-**Software Engineering & Tools**
+**Development Tools & Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-100E0B?style=for-the-badge&logoColor=D4AF68&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-100E0B?style=for-the-badge&logoColor=D4AF68&logo=typescript)
