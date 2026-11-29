@@ -31,8 +31,6 @@ On the infrastructure side, I'm learning about **cloud computing and observabili
 
 **For me, the interesting part starts when the numbers don't add up.** That's when there's something worth investigating.
 
-<br clear="right">
-
 - **Data Analytics:** SQL, Python, business intelligence, and data visualization.
 - **Data Engineering:** Data modeling, databases, data processing, and pipelines.
 - **Cloud & Infrastructure:** Cloud computing, Linux, containers, and networking.
